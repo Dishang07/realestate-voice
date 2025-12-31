@@ -1,0 +1,11 @@
+[
+  {
+    "id": "APT-101",
+    "city": "Bangalore",
+    "area": "Whitefield",
+    "rent": 28000,
+    "bedrooms": 2,
+    "pet_friendly": true,
+    "furnished": true
+  }
+]

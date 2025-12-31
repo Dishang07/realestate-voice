@@ -1,0 +1,7 @@
+node_modules/
+.env
+uploads/
+en_US-lessac-medium.onnx
+en_US-lessac-medium.onnx.json
+response.wav
+tts_input.txt
